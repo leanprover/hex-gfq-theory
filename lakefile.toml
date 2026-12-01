@@ -9,27 +9,27 @@ leanOptions = [
 [[require]]
 name = "HexModArithTheory"
 git = "https://github.com/leanprover/hex-mod-arith-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexPolyFpTheory"
 git = "https://github.com/leanprover/hex-poly-fp-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexConway"
 git = "https://github.com/leanprover/hex-conway.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexGF2Theory"
 git = "https://github.com/leanprover/hex-gf2-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexGFq"
 git = "https://github.com/leanprover/hex-gfq.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "mathlib"
